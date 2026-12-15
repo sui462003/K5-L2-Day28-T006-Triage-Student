@@ -1,11 +1,15 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: **Nhóm T-006**
+- Mã nhóm dùng cho evalkit và giao diện: `T-006`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Phạm Thanh Tùng | 03159 | P5 · Điều phối (Nhóm trưởng) | Giữ giờ, quản lý repo & mốc nộp/tag (`fixes-d28`, `nop-d28`), kiểm bảo mật dữ liệu, giữ `TEAM.md`; tham gia T4 (8 episode + phản biện chéo ≥ 5 episode) |
+| Nguyễn Viết Tiến | 03140 | P1 · Trưởng đánh giá | Dẫn T2–T3: chạy `evalkit`, giữ `ket-qua/metrics_repro.md` và `ket-qua/slices.md` (mọi tỉ lệ có tử số/mẫu số); tham gia T4 (8 episode + phản biện chéo ≥ 5 episode) |
+| Phạm Lâm Anh | 03029 | P2 · Trưởng phân loại | Dẫn T4: chia mẫu 40 episode, hợp nhất và kiểm xung đột `ket-qua/triage.json` + `ket-qua/sample40.json` (đủ 40/40 có số liệu) |
+| Nguyễn Minh Đức | 03059 | P3 · Trưởng sửa nhãn | Dẫn T5: đối chiếu bằng chứng LiDAR, giữ `ket-qua/fixes.csv` (≤ 30 thao tác hợp lệ trước phút 110); tham gia T4 (8 episode + phản biện chéo ≥ 5 episode) |
+| Lâm Trung Hiếu | 03048 | P4 · Trưởng báo cáo | Dẫn T6: giữ `report/team/group_report.md`, `ket-qua/decision.md`, tính recall có trọng số theo class; tham gia T4 (8 episode + phản biện chéo ≥ 5 episode) |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
